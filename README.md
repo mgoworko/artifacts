@@ -1,0 +1,16 @@
+# Artifacts
+
+Milestones of my Scala libraries, in the format of a Maven repository, before they are ready for Maven Central. They
+are experimental, and old versions may be removed.
+
+```scala
+resolvers += "mgoworko" at "https://mgoworko.github.io/artifacts/"
+```
+
+| Library | Artifacts |
+|---|---|
+| [scala-java-sql](https://github.com/mgoworko/scala-java-sql) | `scala-java-sql`, `scala-jdbc-base` |
+
+The versions are in the releases of each library. A published version is never changed.
+
+Release workflows of the libraries add the artifacts with `add.sh`, each with a deploy key of its own.
