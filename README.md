@@ -12,6 +12,7 @@ resolvers += "mgoworko" at "https://mgoworko.github.io/artifacts/"
 | [scala-java-sql](https://github.com/mgoworko/scala-java-sql) | `scala-java-sql`, `scala-jdbc-base` |
 | [scala-config-logging](https://github.com/mgoworko/scala-config-logging) | `scala-config-facade`, `scala-logging-facade` |
 | [scala-postgres-jdbc](https://github.com/mgoworko/scala-postgres-jdbc) | `scala-postgres-jdbc`, `scala-postgres-jdbc-js`, `scala-postgres-jdbc-core`, `scala-jdbc-pool` |
+| [slick-cross](https://github.com/mgoworko/slick-cross) | `slick-cross`, `scala-reactive-streams` |
 
 The versions are in the releases of each library. A published version is never changed.
 
