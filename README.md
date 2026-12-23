@@ -10,6 +10,7 @@ resolvers += "mgoworko" at "https://mgoworko.github.io/artifacts/"
 | Library | Artifacts |
 |---|---|
 | [scala-java-sql](https://github.com/mgoworko/scala-java-sql) | `scala-java-sql`, `scala-jdbc-base` |
+| [scala-config-logging](https://github.com/mgoworko/scala-config-logging) | `scala-config-facade`, `scala-logging-facade` |
 
 The versions are in the releases of each library. A published version is never changed.
 
